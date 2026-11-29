@@ -1,20 +1,20 @@
 {
   "title": "Liga de Primera 2026",
-  "round": "Tras la fecha 28 de 30",
-  "updated": "Actualizado el domingo 22 de noviembre de 2026 a las 22:43.",
+  "round": "Fecha 29 en juego",
+  "updated": "Actualizado el sábado 28 de noviembre de 2026 a las 22:50.",
   "champion": "Colo-Colo ya es campeón.",
   "rows": [
     {
       "pos": 1,
       "team": "Colo-Colo",
-      "pj": 28,
+      "pj": 29,
       "pg": 20,
-      "pe": 4,
+      "pe": 5,
       "pp": 4,
-      "gf": 62,
-      "gc": 30,
+      "gf": 64,
+      "gc": 32,
       "dif": 32,
-      "pts": 64
+      "pts": 65
     },
     {
       "pos": 2,
@@ -43,26 +43,26 @@
     {
       "pos": 4,
       "team": "Coquimbo Unido",
-      "pj": 28,
-      "pg": 12,
+      "pj": 29,
+      "pg": 13,
       "pe": 5,
       "pp": 11,
-      "gf": 41,
-      "gc": 37,
-      "dif": 4,
-      "pts": 41
+      "gf": 44,
+      "gc": 38,
+      "dif": 6,
+      "pts": 44
     },
     {
       "pos": 5,
-      "team": "Deportes Limache",
-      "pj": 28,
-      "pg": 12,
-      "pe": 4,
-      "pp": 12,
-      "gf": 49,
-      "gc": 42,
-      "dif": 7,
-      "pts": 40
+      "team": "Deportes La Serena",
+      "pj": 29,
+      "pg": 10,
+      "pe": 11,
+      "pp": 8,
+      "gf": 44,
+      "gc": 45,
+      "dif": -1,
+      "pts": 41
     },
     {
       "pos": 6,
@@ -78,14 +78,14 @@
     },
     {
       "pos": 7,
-      "team": "Deportes La Serena",
-      "pj": 28,
-      "pg": 10,
-      "pe": 10,
-      "pp": 8,
-      "gf": 42,
-      "gc": 43,
-      "dif": -1,
+      "team": "Deportes Limache",
+      "pj": 29,
+      "pg": 12,
+      "pe": 4,
+      "pp": 13,
+      "gf": 50,
+      "gc": 45,
+      "dif": 5,
       "pts": 40
     },
     {
@@ -225,6 +225,18 @@
   ],
   "notes": "Los cupos internacionales pueden cambiar según quién gane la Copa Chile.",
   "sources": [
+    [
+      "Al Aire Libre · Coquimbo 3-1 Limache",
+      "https://www.alairelibre.cl/futbol/campeonato-nacional/coquimbo-unido-vs-deportes-limache-en-vivo-minuto-a-minuto-liga-de-primera-2026/"
+    ],
+    [
+      "Dale Albo · Colo-Colo 2-2 La Serena",
+      "https://dalealbo.cl/liga-de-primera/tabla-de-posiciones-asi-queda-la-liga-de-primera-tras-el-empate-de-colo-colo-ante-serena"
+    ],
+    [
+      "En Cancha · Tabla fecha 29",
+      "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html"
+    ],
     [
       "En Cancha: Limache 1-2 La Serena",
       "https://www.encancha.cl/futbol-chileno/primera/2026/11/22/en-vivo-deportes-limache-vs-d-la-serena-por-liga-de-primera-minuto-a-minuto-326025.html"
