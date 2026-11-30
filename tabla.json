@@ -1,7 +1,7 @@
 {
   "title": "Liga de Primera 2026",
-  "round": "Fecha 29 en juego",
-  "updated": "Actualizado el sábado 28 de noviembre de 2026 a las 22:50.",
+  "round": "Tras la fecha 29 de 30",
+  "updated": "Actualizado el lunes 30 de noviembre de 2026 a las 07:51.",
   "champion": "Colo-Colo ya es campeón.",
   "rows": [
     {
@@ -19,26 +19,26 @@
     {
       "pos": 2,
       "team": "U. de Chile",
-      "pj": 28,
-      "pg": 16,
+      "pj": 29,
+      "pg": 17,
       "pe": 6,
       "pp": 6,
-      "gf": 48,
-      "gc": 22,
-      "dif": 26,
-      "pts": 54
+      "gf": 53,
+      "gc": 23,
+      "dif": 30,
+      "pts": 57
     },
     {
       "pos": 3,
       "team": "U. Católica",
-      "pj": 28,
-      "pg": 15,
+      "pj": 29,
+      "pg": 16,
       "pe": 4,
       "pp": 9,
-      "gf": 56,
-      "gc": 40,
-      "dif": 16,
-      "pts": 49
+      "gf": 58,
+      "gc": 41,
+      "dif": 17,
+      "pts": 52
     },
     {
       "pos": 4,
@@ -54,6 +54,18 @@
     },
     {
       "pos": 5,
+      "team": "Everton",
+      "pj": 29,
+      "pg": 11,
+      "pe": 8,
+      "pp": 10,
+      "gf": 46,
+      "gc": 39,
+      "dif": 7,
+      "pts": 41
+    },
+    {
+      "pos": 6,
       "team": "Deportes La Serena",
       "pj": 29,
       "pg": 10,
@@ -65,19 +77,19 @@
       "pts": 41
     },
     {
-      "pos": 6,
-      "team": "Everton",
-      "pj": 28,
+      "pos": 7,
+      "team": "Ñublense",
+      "pj": 29,
       "pg": 11,
-      "pe": 7,
+      "pe": 8,
       "pp": 10,
-      "gf": 44,
-      "gc": 37,
-      "dif": 7,
-      "pts": 40
+      "gf": 36,
+      "gc": 43,
+      "dif": -7,
+      "pts": 41
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Deportes Limache",
       "pj": 29,
       "pg": 12,
@@ -89,111 +101,99 @@
       "pts": 40
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Deportes Concepción",
-      "pj": 28,
+      "pj": 29,
       "pg": 11,
       "pe": 6,
-      "pp": 11,
-      "gf": 30,
-      "gc": 30,
-      "dif": 0,
+      "pp": 12,
+      "gf": 31,
+      "gc": 35,
+      "dif": -4,
       "pts": 39
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Palestino",
-      "pj": 28,
+      "pj": 29,
       "pg": 11,
       "pe": 5,
-      "pp": 12,
-      "gf": 39,
-      "gc": 39,
-      "dif": 0,
-      "pts": 38
-    },
-    {
-      "pos": 10,
-      "team": "Ñublense",
-      "pj": 28,
-      "pg": 10,
-      "pe": 8,
-      "pp": 10,
-      "gf": 34,
-      "gc": 43,
-      "dif": -9,
+      "pp": 13,
+      "gf": 40,
+      "gc": 41,
+      "dif": -1,
       "pts": 38
     },
     {
       "pos": 11,
       "team": "Huachipato",
-      "pj": 28,
+      "pj": 29,
       "pg": 10,
       "pe": 7,
-      "pp": 11,
-      "gf": 35,
-      "gc": 41,
-      "dif": -6,
+      "pp": 12,
+      "gf": 36,
+      "gc": 43,
+      "dif": -7,
       "pts": 37
     },
     {
       "pos": 12,
-      "team": "O'Higgins",
-      "pj": 28,
-      "pg": 9,
-      "pe": 4,
-      "pp": 15,
+      "team": "Audax Italiano",
+      "pj": 29,
+      "pg": 8,
+      "pe": 9,
+      "pp": 12,
       "gf": 32,
-      "gc": 43,
-      "dif": -11,
-      "pts": 31
+      "gc": 40,
+      "dif": -8,
+      "pts": 33
     },
     {
       "pos": 13,
-      "team": "Audax Italiano",
-      "pj": 28,
-      "pg": 7,
-      "pe": 9,
-      "pp": 12,
-      "gf": 30,
-      "gc": 39,
-      "dif": -9,
-      "pts": 30
+      "team": "O'Higgins",
+      "pj": 29,
+      "pg": 9,
+      "pe": 5,
+      "pp": 15,
+      "gf": 34,
+      "gc": 45,
+      "dif": -11,
+      "pts": 32
     },
     {
       "pos": 14,
       "team": "Cobresal",
-      "pj": 28,
+      "pj": 29,
       "pg": 8,
       "pe": 6,
-      "pp": 14,
+      "pp": 15,
       "gf": 42,
-      "gc": 52,
-      "dif": -10,
+      "gc": 54,
+      "dif": -12,
       "pts": 30
     },
     {
       "pos": 15,
       "team": "Unión La Calera",
-      "pj": 28,
-      "pg": 7,
+      "pj": 29,
+      "pg": 8,
       "pe": 6,
       "pp": 15,
-      "gf": 25,
-      "gc": 43,
-      "dif": -18,
-      "pts": 27
+      "gf": 27,
+      "gc": 44,
+      "dif": -17,
+      "pts": 30
     },
     {
       "pos": 16,
       "team": "U. de Concepción",
-      "pj": 28,
+      "pj": 29,
       "pg": 7,
       "pe": 5,
-      "pp": 16,
-      "gf": 24,
-      "gc": 52,
-      "dif": -28,
+      "pp": 17,
+      "gf": 25,
+      "gc": 54,
+      "dif": -29,
       "pts": 26
     }
   ],
@@ -226,52 +226,20 @@
   "notes": "Los cupos internacionales pueden cambiar según quién gane la Copa Chile.",
   "sources": [
     [
-      "Al Aire Libre · Coquimbo 3-1 Limache",
-      "https://www.alairelibre.cl/futbol/campeonato-nacional/coquimbo-unido-vs-deportes-limache-en-vivo-minuto-a-minuto-liga-de-primera-2026/"
+      "Bolavip · Tabla tras la fecha 29",
+      "https://bolavip.com/cl/nacional/asi-esta-tabla-de-posiciones-de-la-liga-de-primera-tras-la-fecha-29-descenso-confirmado"
     ],
     [
-      "Dale Albo · Colo-Colo 2-2 La Serena",
-      "https://dalealbo.cl/liga-de-primera/tabla-de-posiciones-asi-queda-la-liga-de-primera-tras-el-empate-de-colo-colo-ante-serena"
+      "Cooperativa · Tabla fecha 29",
+      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html"
     ],
     [
-      "En Cancha · Tabla fecha 29",
-      "https://www.encancha.cl/futbol-chileno/primera/2026/11/28/tabla-de-posiciones-liga-de-primera-fecha-29-partidos-y-horarios-327000.html"
-    ],
-    [
-      "En Cancha: Limache 1-2 La Serena",
-      "https://www.encancha.cl/futbol-chileno/primera/2026/11/22/en-vivo-deportes-limache-vs-d-la-serena-por-liga-de-primera-minuto-a-minuto-326025.html"
-    ],
-    [
-      "Cooperativa: tabla fecha 28",
-      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-28/2026-11-20/122247.html"
-    ],
-    [
-      "Cooperativa · Resultados fecha 28",
-      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-resultados-de-la-fecha-28-de-la-liga-de-primera-2026/2026-11-20/121911.html"
-    ],
-    [
-      "BioBioChile · Palestino 0-1 U. La Calera",
-      "https://biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/20/la-calera-vive-vencio-a-palestino-en-la-cisterna-dejo-el-fondo-y-sigue-luchando-por-no-descender.shtml"
-    ],
-    [
-      "En Cancha · Cobresal 3-2 Audax Italiano",
-      "https://www.encancha.cl/futbol-chileno/primera/2026/11/20/programacion-resultados-y-tabla-de-posiciones-de-la-liga-de-primera-en-su-fecha-28-325778.html"
-    ],
-    [
-      "Emol · Tabla de posiciones",
-      "https://www.emol.com/especiales/2026/deportes/liga-de-primera/tabla-posiciones.asp"
-    ],
-    [
-      "RedGol · U. de Concepción 2-3 Ñublense",
-      "https://redgol.cl/campeonato-nacional/universidad-de-concepcion-2-3-nublense-tabla-de-posiciones-liga-de-primera-jornada-28"
+      "Al Aire Libre · D. Concepción 1-5 U. de Chile",
+      "https://www.alairelibre.cl/futbol/campeonato-nacional/deportes-concepcion-vs-universidad-de-chile-en-vivo-minuto-a-minuto-liga-de-primera-2026/"
     ],
     [
       "Al Aire Libre · Tabla Liga de Primera",
       "https://www.alairelibre.cl/futbol/tabla/liga-de-primera/"
-    ],
-    [
-      "PrensaFútbol · Huachipato 0-0 D. Concepción",
-      "https://www.prensafutbol.cl/huachipato-y-concepcion-empate-clasico-biobio/"
     ]
   ]
 }
