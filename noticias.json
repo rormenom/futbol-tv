@@ -1,5 +1,5 @@
 {
-  "updated": "Semana 49 · 30 nov – 6 dic · Actualizado el sábado 5 de diciembre a las 22:50.",
+  "updated": "Semana 49 · 30 nov – 6 dic · Actualizado el domingo 6 de diciembre a las 13:42.",
   "items": [
     {
       "date": "2026-12-05",
@@ -51,11 +51,27 @@
     },
     {
       "date": "2026-12-05",
+      "time": "09:59",
+      "source": "RedGol",
+      "title": "Víctor Rivero rompe el silencio por el interés de Concepción: “Quieren desestabilizarnos”",
+      "url": "https://redgol.cl/chile/victor-rivero-rompe-el-silencio-por-el-interes-de-concepcion-quieren-desestabilizarnos",
+      "summary": "El DT de Limache responde a los rumores de negociación con el Conce horas antes del duelo y acusa un intento de desestabilizar a su equipo."
+    },
+    {
+      "date": "2026-12-05",
       "time": "",
       "source": "TVU",
       "title": "Sudamericana o nada: Deportes Concepción define todo en casa de Limache",
       "url": "https://www.tvu.cl/prensa/2026/12/05/sudamericana-o-nada-el-deportes-concepcion-define-todo-en-casa-de-limache.html",
       "summary": "Previa del duelo en Quillota: el Conce, con 39 puntos, visita a Limache (40) jugándose un cupo a la Copa Sudamericana."
+    },
+    {
+      "date": "2026-12-05",
+      "time": "",
+      "source": "Sabes.cl",
+      "title": "\"Busca desestabilizarnos...\": Víctor Rivero acusa 'maquinación' por rumor de negociaciones con Deportes Concepción",
+      "url": "https://sabes.cl/2026/12/05/busca-desestabilizarnos-victor-rivero-acusa-maquinacion-por-rumor-de-negociaciones-con-deportes-concepcion",
+      "summary": "Víctor Rivero niega estar negociando con el Conce y califica el rumor como una maniobra para afectar a Limache antes del partido."
     },
     {
       "date": "2026-12-04",
@@ -184,14 +200,6 @@
       "title": "U de Chile 5-1 Deportes Concepción: clasificación a Libertadores 2027",
       "url": "https://duplos.cl/deportes/universidad-de-chile-deportes-concepcion-5-1-libertadores-2027-chile-2/288769/2026/11/30/",
       "summary": "Repaso de la goleada en Collao que dejó a la U con el cupo Chile 2, con el Conce como víctima en la penúltima fecha."
-    },
-    {
-      "date": "2026-11-30",
-      "time": "",
-      "source": "elconce.cl",
-      "title": "BUSCAREMOS LA CLASIFICACIÓN A COPA FRENTE A LIMACHE",
-      "url": "https://elconce.cl/2026/11/30/el-leon-definira-ante-deportes-limache-su-opcion-de-clasificar-a-la-copa-sudamericana/",
-      "summary": "El club anuncia que el León definirá ante Deportes Limache, en la última fecha, su opción de clasificar a la Copa Sudamericana."
     }
   ],
   "follow": [
