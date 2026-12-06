@@ -1,7 +1,7 @@
 {
   "title": "Liga de Primera 2026",
   "round": "Fecha 30 en juego",
-  "updated": "Actualizado el sábado 5 de diciembre de 2026 a las 22:50.",
+  "updated": "Actualizado el domingo 6 de diciembre de 2026 a las 19:50.",
   "champion": "Colo-Colo ya es campeón.",
   "rows": [
     {
@@ -31,14 +31,14 @@
     {
       "pos": 3,
       "team": "U. Católica",
-      "pj": 29,
-      "pg": 16,
+      "pj": 30,
+      "pg": 17,
       "pe": 4,
       "pp": 9,
-      "gf": 58,
+      "gf": 61,
       "gc": 41,
-      "dif": 17,
-      "pts": 52
+      "dif": 20,
+      "pts": 55
     },
     {
       "pos": 4,
@@ -187,13 +187,13 @@
     {
       "pos": 16,
       "team": "U. de Concepción",
-      "pj": 29,
+      "pj": 30,
       "pg": 7,
       "pe": 5,
-      "pp": 17,
+      "pp": 18,
       "gf": 25,
-      "gc": 54,
-      "dif": -29,
+      "gc": 57,
+      "dif": -32,
       "pts": 26
     }
   ],
@@ -236,6 +236,10 @@
     [
       "Emol · Tabla tras la fecha 29",
       "https://www.emol.com/especiales/2026/deportes/liga-de-primera/tabla-posiciones.asp"
+    ],
+    [
+      "Cooperativa: La UC goleó a la descendida U. de Conce",
+      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-goleo-a-la-descendida-u-de-conce-y-sumo-confianza-para-el-duelo/2026-12-06/140100.html"
     ]
   ]
 }
