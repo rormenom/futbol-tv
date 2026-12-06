@@ -1,7 +1,7 @@
 {
   "title": "Liga de Primera 2026",
-  "round": "Tras la fecha 29 de 30",
-  "updated": "Actualizado el lunes 30 de noviembre de 2026 a las 07:51.",
+  "round": "Fecha 30 en juego",
+  "updated": "Actualizado el sábado 5 de diciembre de 2026 a las 22:50.",
   "champion": "Colo-Colo ya es campeón.",
   "rows": [
     {
@@ -42,6 +42,18 @@
     },
     {
       "pos": 4,
+      "team": "Everton",
+      "pj": 30,
+      "pg": 12,
+      "pe": 8,
+      "pp": 10,
+      "gf": 49,
+      "gc": 39,
+      "dif": 10,
+      "pts": 44
+    },
+    {
+      "pos": 5,
       "team": "Coquimbo Unido",
       "pj": 29,
       "pg": 13,
@@ -53,100 +65,88 @@
       "pts": 44
     },
     {
-      "pos": 5,
-      "team": "Everton",
-      "pj": 29,
-      "pg": 11,
-      "pe": 8,
-      "pp": 10,
-      "gf": 46,
-      "gc": 39,
-      "dif": 7,
-      "pts": 41
+      "pos": 6,
+      "team": "Deportes Limache",
+      "pj": 30,
+      "pg": 13,
+      "pe": 4,
+      "pp": 13,
+      "gf": 51,
+      "gc": 45,
+      "dif": 6,
+      "pts": 43
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "Deportes La Serena",
-      "pj": 29,
+      "pj": 30,
       "pg": 10,
-      "pe": 11,
+      "pe": 12,
       "pp": 8,
       "gf": 44,
       "gc": 45,
       "dif": -1,
-      "pts": 41
-    },
-    {
-      "pos": 7,
-      "team": "Ñublense",
-      "pj": 29,
-      "pg": 11,
-      "pe": 8,
-      "pp": 10,
-      "gf": 36,
-      "gc": 43,
-      "dif": -7,
-      "pts": 41
+      "pts": 42
     },
     {
       "pos": 8,
-      "team": "Deportes Limache",
-      "pj": 29,
-      "pg": 12,
-      "pe": 4,
-      "pp": 13,
-      "gf": 50,
-      "gc": 45,
-      "dif": 5,
-      "pts": 40
+      "team": "Ñublense",
+      "pj": 30,
+      "pg": 11,
+      "pe": 9,
+      "pp": 10,
+      "gf": 37,
+      "gc": 44,
+      "dif": -7,
+      "pts": 42
     },
     {
       "pos": 9,
       "team": "Deportes Concepción",
-      "pj": 29,
+      "pj": 30,
       "pg": 11,
       "pe": 6,
-      "pp": 12,
+      "pp": 13,
       "gf": 31,
-      "gc": 35,
-      "dif": -4,
+      "gc": 36,
+      "dif": -5,
       "pts": 39
     },
     {
       "pos": 10,
       "team": "Palestino",
-      "pj": 29,
+      "pj": 30,
       "pg": 11,
       "pe": 5,
-      "pp": 13,
+      "pp": 14,
       "gf": 40,
-      "gc": 41,
-      "dif": -1,
+      "gc": 44,
+      "dif": -4,
       "pts": 38
     },
     {
       "pos": 11,
       "team": "Huachipato",
-      "pj": 29,
+      "pj": 30,
       "pg": 10,
-      "pe": 7,
+      "pe": 8,
       "pp": 12,
-      "gf": 36,
-      "gc": 43,
+      "gf": 37,
+      "gc": 44,
       "dif": -7,
-      "pts": 37
+      "pts": 38
     },
     {
       "pos": 12,
       "team": "Audax Italiano",
-      "pj": 29,
+      "pj": 30,
       "pg": 8,
-      "pe": 9,
+      "pe": 10,
       "pp": 12,
       "gf": 32,
       "gc": 40,
       "dif": -8,
-      "pts": 33
+      "pts": 34
     },
     {
       "pos": 13,
@@ -226,20 +226,16 @@
   "notes": "Los cupos internacionales pueden cambiar según quién gane la Copa Chile.",
   "sources": [
     [
-      "Bolavip · Tabla tras la fecha 29",
-      "https://bolavip.com/cl/nacional/asi-esta-tabla-de-posiciones-de-la-liga-de-primera-tras-la-fecha-29-descenso-confirmado"
+      "Duplos · Resultados del sábado de la fecha 30",
+      "https://duplos.cl/deportes/limache-concepcion-liga-primera-resultados-clasificados-sudamericana-2027-tabla/290936/2026/12/05/"
     ],
     [
-      "Cooperativa · Tabla fecha 29",
-      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html"
+      "RedGol · Limache 1-0 D. Concepción",
+      "https://redgol.cl/chile/everton-tambien-saco-boletos-limache-baja-al-conce-y-logra-historica-clasificacion-a-copa-sudamericana"
     ],
     [
-      "Al Aire Libre · D. Concepción 1-5 U. de Chile",
-      "https://www.alairelibre.cl/futbol/campeonato-nacional/deportes-concepcion-vs-universidad-de-chile-en-vivo-minuto-a-minuto-liga-de-primera-2026/"
-    ],
-    [
-      "Al Aire Libre · Tabla Liga de Primera",
-      "https://www.alairelibre.cl/futbol/tabla/liga-de-primera/"
+      "Emol · Tabla tras la fecha 29",
+      "https://www.emol.com/especiales/2026/deportes/liga-de-primera/tabla-posiciones.asp"
     ]
   ]
 }
