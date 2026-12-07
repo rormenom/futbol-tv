@@ -1,31 +1,31 @@
 {
   "title": "Liga de Primera 2026",
-  "round": "Fecha 30 en juego",
-  "updated": "Actualizado el domingo 6 de diciembre de 2026 a las 19:50.",
+  "round": "Tras la fecha 30 de 30",
+  "updated": "Actualizado el lunes 7 de diciembre de 2026 a las 07:48.",
   "champion": "Colo-Colo ya es campeón.",
   "rows": [
     {
       "pos": 1,
       "team": "Colo-Colo",
-      "pj": 29,
+      "pj": 30,
       "pg": 20,
       "pe": 5,
-      "pp": 4,
+      "pp": 5,
       "gf": 64,
-      "gc": 32,
-      "dif": 32,
+      "gc": 33,
+      "dif": 31,
       "pts": 65
     },
     {
       "pos": 2,
       "team": "U. de Chile",
-      "pj": 29,
+      "pj": 30,
       "pg": 17,
       "pe": 6,
-      "pp": 6,
+      "pp": 7,
       "gf": 53,
-      "gc": 23,
-      "dif": 30,
+      "gc": 24,
+      "dif": 29,
       "pts": 57
     },
     {
@@ -55,13 +55,13 @@
     {
       "pos": 5,
       "team": "Coquimbo Unido",
-      "pj": 29,
+      "pj": 30,
       "pg": 13,
       "pe": 5,
-      "pp": 11,
-      "gf": 44,
-      "gc": 38,
-      "dif": 6,
+      "pp": 12,
+      "gf": 45,
+      "gc": 40,
+      "dif": 5,
       "pts": 44
     },
     {
@@ -138,6 +138,18 @@
     },
     {
       "pos": 12,
+      "team": "O'Higgins",
+      "pj": 30,
+      "pg": 10,
+      "pe": 5,
+      "pp": 15,
+      "gf": 36,
+      "gc": 46,
+      "dif": -10,
+      "pts": 35
+    },
+    {
+      "pos": 13,
       "team": "Audax Italiano",
       "pj": 30,
       "pg": 8,
@@ -149,40 +161,28 @@
       "pts": 34
     },
     {
-      "pos": 13,
-      "team": "O'Higgins",
-      "pj": 29,
-      "pg": 9,
-      "pe": 5,
-      "pp": 15,
-      "gf": 34,
-      "gc": 45,
-      "dif": -11,
-      "pts": 32
-    },
-    {
       "pos": 14,
       "team": "Cobresal",
-      "pj": 29,
-      "pg": 8,
+      "pj": 30,
+      "pg": 9,
       "pe": 6,
       "pp": 15,
-      "gf": 42,
+      "gf": 43,
       "gc": 54,
-      "dif": -12,
-      "pts": 30
+      "dif": -11,
+      "pts": 33
     },
     {
       "pos": 15,
       "team": "Unión La Calera",
-      "pj": 29,
-      "pg": 8,
+      "pj": 30,
+      "pg": 9,
       "pe": 6,
       "pp": 15,
-      "gf": 27,
+      "gf": 28,
       "gc": 44,
-      "dif": -17,
-      "pts": 30
+      "dif": -16,
+      "pts": 33
     },
     {
       "pos": 16,
@@ -226,20 +226,12 @@
   "notes": "Los cupos internacionales pueden cambiar según quién gane la Copa Chile.",
   "sources": [
     [
-      "Duplos · Resultados del sábado de la fecha 30",
-      "https://duplos.cl/deportes/limache-concepcion-liga-primera-resultados-clasificados-sudamericana-2027-tabla/290936/2026/12/05/"
+      "Cooperativa · Resumen última fecha",
+      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-union-la-calera-descendio-y-limache-con-la-serena-hicieron/2026-12-06/214717.html"
     ],
     [
-      "RedGol · Limache 1-0 D. Concepción",
-      "https://redgol.cl/chile/everton-tambien-saco-boletos-limache-baja-al-conce-y-logra-historica-clasificacion-a-copa-sudamericana"
-    ],
-    [
-      "Emol · Tabla tras la fecha 29",
-      "https://www.emol.com/especiales/2026/deportes/liga-de-primera/tabla-posiciones.asp"
-    ],
-    [
-      "Cooperativa: La UC goleó a la descendida U. de Conce",
-      "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-goleo-a-la-descendida-u-de-conce-y-sumo-confianza-para-el-duelo/2026-12-06/140100.html"
+      "Duplos · Tabla final Liga de Primera 2026",
+      "https://duplos.cl/deportes/futbol-chileno-tabla-posiciones-final-liga-primera-2026-descenso-clasificados/291291/2026/12/06/"
     ]
   ]
 }
