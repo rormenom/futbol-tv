@@ -1,67 +1,48 @@
 {
-  "week": "Semana 51 · 14 dic – 20 dic 2026",
-  "updated": "Actualizado el lunes 14 de diciembre de 2026. Próxima actualización: lunes 21 de diciembre, 06:00.",
+  "week": "Semana 52 · 21 dic – 27 dic 2026",
+  "updated": "Actualizado el lunes 21 de diciembre de 2026. Próxima actualización: lunes 28 de diciembre, 06:00.",
   "team": {
     "name": "Deportes Concepción",
-    "none": "Sin partido esta semana: el Conce cerró la Liga de Primera 2026 en el 9.° lugar con 39 puntos. Próximo: temporada 2027 (fecha y rival por confirmar)."
+    "none": "Sin partido esta semana: receso de fin de temporada (el Conce terminó 9.° en la Liga de Primera 2026 con 39 puntos). Próximo: temporada 2027 (fecha y rival por confirmar)."
   },
   "highlights": [
     {
-      "when": "Copa Intercontinental · Mié 16 dic · 13:00",
-      "match": "PSG vs. Mamelodi Sundowns",
-      "ch": "DAZN"
-    },
-    {
-      "when": "Definición Chile 4 · Jue 17 dic · 18:00",
-      "match": "U. Católica vs. Everton",
-      "ch": "TNT Sports Premium · HBO Max (por confirmar)"
-    },
-    {
-      "when": "Premier League · Sáb 19 dic · 14:30",
-      "match": "Liverpool vs. Tottenham",
+      "when": "Premier League · Sáb 26 dic · 12:00",
+      "match": "Tottenham vs. Bournemouth",
       "ch": "Disney+ Premium"
     },
     {
-      "when": "LaLiga · Sáb 19 dic · 17:00",
-      "match": "Barcelona vs. Real Sociedad",
+      "when": "Premier League · Sáb 26 dic · 14:30",
+      "match": "Hull City vs. Liverpool",
       "ch": "Disney+ Premium"
     },
     {
-      "when": "Premier League · Dom 20 dic · 13:30",
-      "match": "Arsenal vs. Manchester United",
+      "when": "Premier League · Sáb 26 dic · 17:00",
+      "match": "Newcastle vs. Manchester City",
       "ch": "Disney+ Premium"
     },
     {
-      "when": "LaLiga · Dom 20 dic · 17:00",
-      "match": "Deportivo La Coruña vs. Real Madrid",
+      "when": "Premier League · Dom 27 dic · 11:00",
+      "match": "Coventry City vs. Chelsea",
+      "ch": "Disney+ Premium"
+    },
+    {
+      "when": "Premier League · Dom 27 dic · 13:30",
+      "match": "Manchester United vs. Nottingham Forest",
+      "ch": "Disney+ Premium"
+    },
+    {
+      "when": "Premier League · Dom 27 dic · 16:00",
+      "match": "Crystal Palace vs. Arsenal",
       "ch": "Disney+ Premium"
     }
   ],
   "comps": [
     {
       "name": "Liga de Primera",
-      "sub": "Definición cupo Chile 4 a Copa Libertadores 2027",
-      "days": [
-        {
-          "day": "Jueves 17 dic",
-          "rows": [
-            {
-              "t": "18:00",
-              "m": "U. Católica vs. Everton",
-              "s": "Partido único · Estadio El Teniente (Rancagua)",
-              "ch": "TNT Sports Premium · HBO Max (por confirmar)"
-            }
-          ]
-        }
-      ],
-      "next": "<b>Torneo terminado:</b> Colo-Colo campeón; Unión La Calera y U. de Concepción descendieron. Deportes Concepción terminó 9.° con 39 puntos."
-    },
-    {
-      "name": "Copa Chile",
-      "sub": "Temporada terminada",
       "days": [],
       "empty": "Sin partidos esta semana.",
-      "next": "<b>U. de Chile campeón:</b> venció a Colo-Colo por penales (1-1, 3-2) en la final del domingo 13 de diciembre en Rancagua."
+      "next": "<b>Torneo 2026 terminado:</b> Colo-Colo campeón. La Liga de Primera 2027 comienza a inicios de año (fecha por confirmar)."
     },
     {
       "name": "Copa Libertadores",
@@ -84,148 +65,74 @@
     },
     {
       "name": "Otras ligas",
-      "sub": "Copa Intercontinental, Premier, LaLiga, Serie A, Bundesliga y Conference League",
+      "sub": "Premier League (Boxing Day). LaLiga, Serie A, Bundesliga y Ligue 1 en receso navideño: vuelven entre el 2 y el 3 de enero.",
       "days": [
         {
-          "day": "Lunes 14 dic",
-          "rows": [
-            {
-              "t": "17:00",
-              "m": "Hull City vs. Tottenham",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            }
-          ]
-        },
-        {
-          "day": "Miércoles 16 dic",
-          "rows": [
-            {
-              "t": "13:00",
-              "m": "PSG vs. Mamelodi Sundowns",
-              "s": "Copa Intercontinental · Final · Rayán (Catar)",
-              "ch": "DAZN"
-            }
-          ]
-        },
-        {
-          "day": "Jueves 17 dic",
-          "rows": [
-            {
-              "t": "17:00",
-              "m": "Ajax vs. Getafe",
-              "s": "Conference League",
-              "ch": "Disney+ Premium · ESPN (por confirmar)"
-            },
-            {
-              "t": "17:00",
-              "m": "Atalanta vs. Mjällby",
-              "s": "Conference League",
-              "ch": "Disney+ Premium · ESPN (por confirmar)"
-            },
-            {
-              "t": "17:00",
-              "m": "Panathinaikos vs. Brighton",
-              "s": "Conference League",
-              "ch": "Disney+ Premium · ESPN (por confirmar)"
-            }
-          ]
-        },
-        {
-          "day": "Viernes 18 dic",
-          "rows": [
-            {
-              "t": "16:30",
-              "m": "Bayern Múnich vs. Werder Bremen",
-              "s": "Bundesliga",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "16:45",
-              "m": "Lecce vs. Inter",
-              "s": "Serie A",
-              "ch": "Disney+ Premium"
-            }
-          ]
-        },
-        {
-          "day": "Sábado 19 dic",
+          "day": "Sábado 26 dic",
           "rows": [
             {
               "t": "09:30",
-              "m": "Brentford vs. Newcastle",
+              "m": "Aston Villa vs. Leeds United",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
               "t": "12:00",
-              "m": "Manchester City vs. Hull City",
+              "m": "Everton vs. Sunderland",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
-              "t": "14:00",
-              "m": "AC Milan vs. Como",
-              "s": "Serie A",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "14:30",
-              "m": "RB Leipzig vs. Borussia Dortmund",
-              "s": "Bundesliga",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "14:30",
-              "m": "Liverpool vs. Tottenham",
+              "t": "12:00",
+              "m": "Fulham vs. Brighton",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
-              "t": "16:45",
-              "m": "AS Roma vs. Juventus",
-              "s": "Serie A",
+              "t": "12:00",
+              "m": "Ipswich Town vs. Brentford",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "12:00",
+              "m": "Tottenham vs. Bournemouth",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "14:30",
+              "m": "Hull City vs. Liverpool",
+              "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
               "t": "17:00",
-              "m": "Barcelona vs. Real Sociedad",
-              "s": "LaLiga",
+              "m": "Newcastle vs. Manchester City",
+              "s": "Premier League",
               "ch": "Disney+ Premium"
             }
           ]
         },
         {
-          "day": "Domingo 20 dic",
+          "day": "Domingo 27 dic",
           "rows": [
             {
               "t": "11:00",
-              "m": "Brighton vs. Ipswich",
+              "m": "Coventry City vs. Chelsea",
               "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "12:15",
-              "m": "Celta de Vigo vs. Atlético de Madrid",
-              "s": "LaLiga",
               "ch": "Disney+ Premium"
             },
             {
               "t": "13:30",
-              "m": "Arsenal vs. Manchester United",
+              "m": "Manchester United vs. Nottingham Forest",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
-              "t": "16:45",
-              "m": "Atalanta vs. Napoli",
-              "s": "Serie A",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "17:00",
-              "m": "Deportivo La Coruña vs. Real Madrid",
-              "s": "LaLiga",
+              "t": "16:00",
+              "m": "Crystal Palace vs. Arsenal",
+              "s": "Premier League",
               "ch": "Disney+ Premium"
             }
           ]
@@ -233,39 +140,23 @@
       ]
     }
   ],
-  "notes": "Horarios en hora de Chile continental (UTC−3, horario de verano); Reino Unido está 3 horas adelante y Europa central 4. Programación preparada por la tarea de noticias como respaldo: los canales «por confirmar» pueden cambiar. La Copa Intercontinental se transmite por DAZN.",
+  "notes": "Horarios en hora de Chile continental (UTC−3, horario de verano); Reino Unido está 3 horas adelante. Semana de receso en Chile y en la mayoría de las ligas europeas; solo juega la Premier League por Boxing Day. Programación preparada por la tarea de noticias como respaldo: horarios y canales pueden cambiar.",
   "sources": [
     [
-      "RedGol · Programación Chile 4 U. Católica vs. Everton",
-      "https://redgol.cl/ucatolica/confirmado-la-programacion-para-la-final-por-el-chile-4-entre-universidad-catolica-y-everton"
+      "Sports Illustrated · Calendario navideño Premier League 2026-27",
+      "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
     ],
     [
-      "Emol · U. de Chile campeón de Copa Chile",
-      "https://www.emol.com/noticias/Deportes/2026/12/13/1219864/udechile-campeon-copachile-penales-colocolo.html"
+      "Premier League · Partidos de Boxing Day confirmados",
+      "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
     ],
     [
-      "T13 · Final Copa Intercontinental 2026",
-      "https://www.t13.cl/noticia/deportes13/con-chileno-allende-cuando-hora-final-copa-intercontinental-2026-12-12-2026"
+      "Juventus · Horarios Serie A fechas 13 a 19",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
     ],
     [
-      "Nacionale · Premier League hasta Navidad",
-      "https://www.nacionale.com/en/articles/premier-league-fixtures-next-hull-spurs-monday-christmas-boxing-day-new-year-tv"
-    ],
-    [
-      "El Desmarque · Horarios jornada 17 LaLiga",
-      "https://www.eldesmarque.com/futbol/liga-1a-division/20261130/horarios-fechas-tv-jornada-17-laliga-ea-sports_18_020852204.html"
-    ],
-    [
-      "SportBusy · Serie A diciembre 2026",
-      "https://www.sportbusy.com/serie-a-schedule-december-2026/"
-    ],
-    [
-      "ESPN · Calendario Bundesliga",
-      "https://www.espn.com/soccer/schedule/_/league/ger.1"
-    ],
-    [
-      "Football Web Pages · Conference League 17 dic",
-      "https://www.footballwebpages.co.uk/20261217"
+      "LaLiga · Real Madrid vs. Getafe (jornada 18)",
+      "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18"
     ]
   ]
 }
