@@ -1,39 +1,39 @@
 {
-  "week": "Semana 52 · 21 dic – 27 dic 2026",
-  "updated": "Actualizado el lunes 21 de diciembre de 2026. Próxima actualización: lunes 28 de diciembre, 06:00.",
+  "week": "Semana 53 · 28 dic – 3 ene 2027",
+  "updated": "Actualizado el lunes 28 de diciembre de 2026. Próxima actualización: lunes 4 de enero, 06:00.",
   "team": {
     "name": "Deportes Concepción",
-    "none": "Sin partido esta semana: receso de fin de temporada (el Conce terminó 9.° en la Liga de Primera 2026 con 39 puntos). Próximo: temporada 2027 (fecha y rival por confirmar)."
+    "none": "Sin partido esta semana: receso de fin de temporada (el Conce terminó 9.° en la Liga de Primera 2026). Próximo: temporada 2027 (fecha y rival por confirmar)."
   },
   "highlights": [
     {
-      "when": "Premier League · Sáb 26 dic · 12:00",
-      "match": "Tottenham vs. Bournemouth",
+      "when": "Premier League · Mar 29 dic · 17:15",
+      "match": "Everton vs. Manchester City",
       "ch": "Disney+ Premium"
     },
     {
-      "when": "Premier League · Sáb 26 dic · 14:30",
-      "match": "Hull City vs. Liverpool",
+      "when": "Premier League · Mié 30 dic · 17:15",
+      "match": "Aston Villa vs. Liverpool",
       "ch": "Disney+ Premium"
     },
     {
-      "when": "Premier League · Sáb 26 dic · 17:00",
-      "match": "Newcastle vs. Manchester City",
-      "ch": "Disney+ Premium"
+      "when": "LaLiga · Sáb 2 ene · 10:00",
+      "match": "Rayo Vallecano vs. Atlético de Madrid",
+      "ch": "Disney+ Premium (por confirmar)"
     },
     {
-      "when": "Premier League · Dom 27 dic · 11:00",
-      "match": "Coventry City vs. Chelsea",
-      "ch": "Disney+ Premium"
+      "when": "LaLiga · Sáb 2 ene · 17:00",
+      "match": "Espanyol vs. Barcelona",
+      "ch": "Disney+ Premium (por confirmar)"
     },
     {
-      "when": "Premier League · Dom 27 dic · 13:30",
-      "match": "Manchester United vs. Nottingham Forest",
-      "ch": "Disney+ Premium"
+      "when": "LaLiga · Dom 3 ene · 12:15",
+      "match": "Real Madrid vs. Getafe",
+      "ch": "Disney+ Premium (por confirmar)"
     },
     {
-      "when": "Premier League · Dom 27 dic · 16:00",
-      "match": "Crystal Palace vs. Arsenal",
+      "when": "Serie A · Dom 3 ene · 16:45",
+      "match": "Bologna vs. Juventus",
       "ch": "Disney+ Premium"
     }
   ],
@@ -65,74 +65,149 @@
     },
     {
       "name": "Otras ligas",
-      "sub": "Premier League (Boxing Day). LaLiga, Serie A, Bundesliga y Ligue 1 en receso navideño (LaLiga y Serie A vuelven el 2-3 de enero).",
+      "sub": "Premier League (fechas 19 y 20), regreso de LaLiga (jornada 18) y Serie A (fecha 17). Bundesliga y Ligue 1 en receso invernal.",
       "days": [
         {
-          "day": "Sábado 26 dic",
+          "day": "Martes 29 dic",
           "rows": [
             {
-              "t": "09:30",
-              "m": "Aston Villa vs. Leeds United",
+              "t": "16:30",
+              "m": "Tottenham vs. Brighton",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
-              "t": "12:00",
-              "m": "Everton vs. Sunderland",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "12:00",
-              "m": "Fulham vs. Brighton",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "12:00",
-              "m": "Ipswich Town vs. Brentford",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "12:00",
-              "m": "Tottenham vs. Bournemouth",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "14:30",
-              "m": "Hull City vs. Liverpool",
-              "s": "Premier League",
-              "ch": "Disney+ Premium"
-            },
-            {
-              "t": "17:00",
-              "m": "Newcastle vs. Manchester City",
+              "t": "17:15",
+              "m": "Everton vs. Manchester City",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             }
           ]
         },
         {
-          "day": "Domingo 27 dic",
+          "day": "Miércoles 30 dic",
           "rows": [
             {
-              "t": "11:00",
-              "m": "Coventry City vs. Chelsea",
+              "t": "16:30",
+              "m": "Fulham vs. Arsenal",
               "s": "Premier League",
               "ch": "Disney+ Premium"
+            },
+            {
+              "t": "17:15",
+              "m": "Aston Villa vs. Liverpool",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "17:15",
+              "m": "Ipswich Town vs. Chelsea",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            }
+          ]
+        },
+        {
+          "day": "Viernes 1 ene",
+          "rows": [
+            {
+              "t": "17:00",
+              "m": "Leeds United vs. Everton",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            }
+          ]
+        },
+        {
+          "day": "Sábado 2 ene",
+          "rows": [
+            {
+              "t": "09:30",
+              "m": "Brighton vs. Manchester United",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "10:00",
+              "m": "Rayo Vallecano vs. Atlético de Madrid",
+              "s": "LaLiga",
+              "ch": "Disney+ Premium (por confirmar)"
+            },
+            {
+              "t": "12:00",
+              "m": "Arsenal vs. Ipswich Town",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "12:00",
+              "m": "Liverpool vs. Coventry City",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "14:30",
+              "m": "Bournemouth vs. Aston Villa",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "16:45",
+              "m": "Monza vs. Milan",
+              "s": "Serie A",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "17:00",
+              "m": "Espanyol vs. Barcelona",
+              "s": "LaLiga",
+              "ch": "Disney+ Premium (por confirmar)"
+            }
+          ]
+        },
+        {
+          "day": "Domingo 3 ene",
+          "rows": [
+            {
+              "t": "08:30",
+              "m": "Inter vs. Sassuolo",
+              "s": "Serie A",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "10:00",
+              "m": "Villarreal vs. Sevilla",
+              "s": "LaLiga",
+              "ch": "Disney+ Premium (por confirmar)"
+            },
+            {
+              "t": "11:00",
+              "m": "Chelsea vs. Newcastle",
+              "s": "Premier League",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "12:15",
+              "m": "Real Madrid vs. Getafe",
+              "s": "LaLiga",
+              "ch": "Disney+ Premium (por confirmar)"
             },
             {
               "t": "13:30",
-              "m": "Manchester United vs. Nottingham Forest",
+              "m": "Manchester City vs. Tottenham",
               "s": "Premier League",
               "ch": "Disney+ Premium"
             },
             {
-              "t": "16:00",
-              "m": "Crystal Palace vs. Arsenal",
-              "s": "Premier League",
+              "t": "14:00",
+              "m": "Parma vs. Napoli",
+              "s": "Serie A",
+              "ch": "Disney+ Premium"
+            },
+            {
+              "t": "16:45",
+              "m": "Bologna vs. Juventus",
+              "s": "Serie A",
               "ch": "Disney+ Premium"
             }
           ]
@@ -140,23 +215,19 @@
       ]
     }
   ],
-  "notes": "Horarios en hora de Chile continental (UTC−3, horario de verano); Reino Unido está 3 horas adelante. Semana de receso en Chile y en la mayoría de las ligas europeas; solo juega la Premier League por Boxing Day. Programación preparada por la tarea de noticias como respaldo: horarios y canales pueden cambiar.",
+  "notes": "Horarios en hora de Chile continental (UTC−3, horario de verano); Reino Unido está 3 horas adelante y España e Italia 4 horas adelante. Receso en Chile; en Europa juegan la Premier League y, desde el 2 de enero, LaLiga y la Serie A. Programación preparada por la tarea de noticias como respaldo: horarios y canales pueden cambiar.",
   "sources": [
     [
-      "Sports Illustrated · Calendario navideño Premier League 2026-27",
-      "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+      "Savvy Sports · Festive football 2026/27 (horarios Reino Unido)",
+      "https://savvysports.co.uk/events/festive-football-2026"
     ],
     [
-      "Premier League · Partidos de Boxing Day confirmados",
-      "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      "El Pespunte · Horarios jornada 18 de LaLiga",
+      "https://www.elpespunte.es/otros/cuando-empieza-laliga-enero-2027-fecha-horarios-partidos-jornada-18/20261226101121170942.html"
     ],
     [
-      "Juventus · Horarios Serie A fechas 13 a 19",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
-    ],
-    [
-      "LaLiga · Real Madrid vs. Getafe (jornada 18)",
-      "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18"
+      "SportMediaset · Serie A, prossimo turno (17ª giornata)",
+      "https://www.sportmediaset.mediaset.it/calcio/serie-a-le-partite-del-prossimo-turno-il-campionato-torna-nel-2027_120352957-202602k.shtml"
     ]
   ]
 }
